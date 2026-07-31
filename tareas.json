@@ -1,0 +1,38 @@
+[
+    {
+        "id": "f1a2b3c4-d5e6-4789-a123-456789abcdef",
+        "descripcion": "Estudiar JavaScript durante 2 horas",
+        "estado": false,
+        "fechaCreacion": "10/07/2026"
+    },
+    {
+        "id": "9b8a7c6d-5e4f-4321-b987-654321fedcba",
+        "descripcion": "Comprar víveres para la semana",
+        "estado": true,
+        "fechaCreacion": "10/07/2026"
+    },
+    {
+        "id": "3d7f9a11-22bc-4e65-a2d1-9f0b4c6d8e12",
+        "descripcion": "Realizar ejercicios del módulo Full Stack",
+        "estado": false,
+        "fechaCreacion": "10/07/2026"
+    },
+    {
+        "id": "5e8c1d44-7a91-4a23-b8f0-3c6d9e1f2b45",
+        "descripcion": "Enviar el proyecto ABP al aula virtual",
+        "estado": true,
+        "fechaCreacion": "10/07/2026"
+    },
+    {
+        "id": "8f2a6b33-1c7d-4b98-90ef-7d4a3b2c1e55",
+        "descripcion": "Organizar el escritorio de trabajo",
+        "estado": false,
+        "fechaCreacion": "10/07/2026"
+    },
+    {
+        "id": "2a4d8f77-6b55-41c9-8d2a-5e7f9b1c3d66",
+        "descripcion": "Respaldar el proyecto en GitHub",
+        "estado": false,
+        "fechaCreacion": "10/07/2026"
+    }
+]
